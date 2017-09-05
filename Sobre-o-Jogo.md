@@ -14,7 +14,8 @@ Baseamos o desenvolvimento de Barrel Rampage no jogo exemplo Tanks!, desenvolvid
 - Novos veículos e novo cenário
 
 ## Como Jogar:
-
+Um jogador controla o veículo pelas teclas W, A, S e D, enquanto o outro usa as setas. 
+Para atirar, 
 Descrever como jogar. Coloque imagens necessárias caso seja necessário.
 
 ## Como compilar o jogo:
