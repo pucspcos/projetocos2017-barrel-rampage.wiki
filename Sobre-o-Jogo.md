@@ -1,11 +1,17 @@
+
 # BARREL RAMPAGE
 
-Barrel Rampage éDescreva aqui o que é o jogo qual é o objetivo do jogo. Descreva a motivação do projeto e como se deu o seu processo criativo. A motivação e o processo de criação do jogo podem ser separados em subtópicos.
+Barrel Rampage é um jogo multiplayer local para dois jogadores que usam apenas um teclado. Cada um controla um tanque, tendo disponível para si duas armas: uma metralhadora e um canhão. Ganha quem destruir o maior número de barris dentro do tempo limite. Você pode destruir seu adversário para ganhar vantagem.
 
-## Motivação:
+### Motivação:
 O projeto está sendo produzido para a disciplina de Comunidades Open Source, além de ser uma importante adição ao portfólio dos membros envolvidos.
 
-## Processo de criação do jogo:
+### Processo de criação do jogo:
+Baseamos o desenvolvimento de Barrel Rampage no jogo exemplo Tanks!, desenvolvido pela Unity Technologies. Adicionaremos ao jogo original:
+- Mecânica de tempo limite
+- Nova arma: Metralhadora
+- Menus com novo estilo artístico
+- Novos veículos e novo cenário
 
 ## Como Jogar:
 
