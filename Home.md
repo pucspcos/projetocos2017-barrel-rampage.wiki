@@ -3,7 +3,7 @@
 Barrel Rampage éDescreva aqui o que é o jogo qual é o objetivo do jogo. Descreva a motivação do projeto e como se deu o seu processo criativo. A motivação e o processo de criação do jogo podem ser separados em subtópicos.
 
 ## Motivação:
-### O projeto está sendo produzido para a disciplina de Comunidades Open Source, além de ser uma importante adição ao portfólio dos membros envolvidos.
+O projeto está sendo produzido para a disciplina de Comunidades Open Source, além de ser uma importante adição ao portfólio dos membros envolvidos.
 
 ## Processo de criação do jogo:
 
