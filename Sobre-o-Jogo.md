@@ -26,6 +26,4 @@ O jogo pode ser compilado e aprimorado através da versão 5.6.1f1 da Unity 3D. 
 
 ## Novidades sobre o projeto:
 
-Indique o link do projeto no Itch IO https://itch.io.
-
-OBS: Em todo o documento pode ser incluído imagens explicativas, caso necessário.
+https://renandores.itch.io/barrel-rampage
