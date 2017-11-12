@@ -22,7 +22,7 @@ Para atirar, os jogadores disparam a metralhadora com R/Right Shift, enquanto o 
 
 ## Como compilar o jogo:
 
-O jogo pode ser compilado e aprimorado através da versão 5.6.1f1 da Unity 3D. Além disso, é necessário possuir o FMOD Studio 1.09.06. a Trilha Sonora do jogo está construída dinamicamente através do FMOD Studio. 
+O jogo pode ser compilado e aprimorado através da versão 5.6.1f1 da Unity 3D. Além disso, é necessário possuir o FMOD Studio 1.09.06. a Trilha Sonora do jogo está construída dinamicamente através do FMOD Studio. Para que o projeto funcione, é necessário vincular o projeto do FMOD presente na pasta Barrel_Rampage_FMOD: ao abrir a Unity, procure pelo menu "FMOD", no topo da tela, selecione "Edit Settings", e em "Studio Project Path" clique em Browse. Na nova janela, procure pela pasta do projeto FMOD e dê duplo clique no arquivo "Barrel_Rampage_FMOD.fspro".
 
 ## Novidades sobre o projeto:
 
