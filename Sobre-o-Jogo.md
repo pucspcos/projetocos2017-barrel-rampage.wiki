@@ -28,4 +28,4 @@ O jogo pode ser compilado e aprimorado através da versão 5.6.1f1 da Unity 3D. 
 
 Link no Itch IO - https://renandores.itch.io/barrel-rampage
 
-Website do Jogo - 
+Website do Jogo - https://barrelrampage.wixsite.com/barrelrampage
